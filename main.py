@@ -1,7 +1,7 @@
 import os
 
 # One line: the houseplant's own performance review of its caretaker.
-LINE = "Performance review: waters me like an apology, calls this 'bright indirect light,' vanished a week without notice. Escalated to HR. I am HR."
+LINE = "Performance review: waters me like an apology, calls this 'bright indirect light,' vanished for a week. Escalated to HR. I am HR."
 
 def main():
     os.makedirs("/output", exist_ok=True)
